@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn==1.9.1
+matplotlib
+seaborn
+joblib
+streamlit
+xgboost
+lightgbm
+catboost
